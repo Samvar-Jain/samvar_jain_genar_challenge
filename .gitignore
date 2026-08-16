@@ -10,6 +10,17 @@ data/*.xlsx
 # Pipeline outputs (regenerate with a run)
 outputs/
 
+# Environment / secrets
+.env
+.env.*
+
+# Test / tool caches
+.pytest_cache/
+.coverage
+
+# Local archives
+*.zip
+
 # OS / editor
 .DS_Store
 Thumbs.db

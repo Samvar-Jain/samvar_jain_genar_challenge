@@ -369,7 +369,7 @@ regression set.
 
 ## Version 1
 
-A one-page design doc (`docs/version1_design.md`) covers how Version 0 evolves
+A one-page design doc (`version1/version1_design.md`) covers how Version 0 evolves
 to support additional report types (PSUR/PBRER/DSUR/CSR) with config-only
 changes, versioned runs (dataset + analysis + prompt + model → report), and
 evidence tracing.
