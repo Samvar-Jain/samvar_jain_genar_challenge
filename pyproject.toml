@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pader-pipeline"
+version = "0.1.0"
+description = "Version 0 prototype: evidence-backed Periodic Adverse Drug Experience Report generation"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "PyYAML>=6.0",
+    "google-genai>=1.0",
+    "anthropic>=0.40",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["pader"]

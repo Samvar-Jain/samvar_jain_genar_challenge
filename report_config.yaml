@@ -1,0 +1,79 @@
+# Report type configuration.
+# Declares, per report type: which sections exist (render order), which
+# analyses each section needs, and which prompt template to use.
+# PADER is the first entry; adding PSUR later = a new entry here, not a rewrite.
+
+llm:
+  provider: "gemini"                # anthropic | gemini
+  model: "gemini-2.5-flash"         # override with GEMINI_MODEL (gemini) / ANTHROPIC_MODEL (anthropic) env var
+  max_tokens: 900
+  temperature: 0
+
+report_types:
+  pader:
+    title: "Periodic Adverse Drug Experience Report"
+    product: "Bisoprolol"
+    sections:
+      - id: reporting_period
+        title: "Reporting Period"
+        mode: template          # dates computed by Python; rendered deterministically
+        analyses: [reporting_period.v1]
+
+      - id: narrative_summary
+        title: "Narrative Summary and Analysis"
+        mode: llm
+        prompt: "prompts/sections/narrative_summary.md"
+        analyses:
+          - reporting_period.v1
+          - total_cases.v1
+          - serious_vs_nonserious.v1
+          - top_reactions.v1
+          - outcomes_breakdown.v1
+
+      - id: summary_analysis_of_cases
+        title: "Summary Analysis of Cases"
+        mode: llm
+        prompt: "prompts/sections/summary_analysis_of_cases.md"
+        analyses:
+          - total_cases.v1
+          - serious_vs_nonserious.v1
+          - seriousness_breakdown.v1
+          - by_age_group.v1
+          - by_sex.v1
+          - by_country.v1
+          - outcomes_breakdown.v1
+
+      - id: reaction_analysis
+        title: "Reaction/Adverse Event Analysis"
+        mode: llm
+        prompt: "prompts/sections/reaction_analysis.md"
+        analyses:
+          - top_reactions.v1
+          - top_serious_reactions.v1
+          - outcomes_breakdown.v1
+
+      - id: serious_cases_15day
+        title: "Serious Cases / 15-Day Alerts"
+        mode: llm
+        prompt: "prompts/sections/serious_cases_15day.md"
+        analyses:
+          - serious_vs_nonserious.v1
+          - seriousness_breakdown.v1
+          - alert_cases_summary.v1
+
+      - id: trends
+        title: "Trends and Important Observations"
+        mode: llm
+        prompt: "prompts/sections/trends.md"
+        analyses:
+          - trend_over_time.v1
+
+      - id: history_of_actions
+        title: "History of Actions"
+        mode: template          # no data supplied; must state so explicitly
+        analyses: []
+
+      - id: case_index
+        title: "Case Index/Listing"
+        mode: template          # 1,024-row table rendered deterministically from case_index.v1
+        analyses: [case_index.v1]

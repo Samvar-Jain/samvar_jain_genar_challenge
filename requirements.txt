@@ -1,0 +1,5 @@
+pandas>=2.0
+PyYAML>=6.0
+# LLM providers — install the one(s) you use:
+google-genai>=1.0    # Gemini (default provider: llm.provider = "gemini")
+anthropic>=0.40      # Anthropic Claude (llm.provider = "anthropic")

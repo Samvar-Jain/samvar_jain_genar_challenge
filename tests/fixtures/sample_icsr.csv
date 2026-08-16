@@ -1,0 +1,9 @@
+safetyreportid,serious,receivedate,fulfillexpeditecriteria,seriousnessdeath,seriousnesslifethreatening,seriousnesshospitalization,seriousnessdisabling,seriousnesscongenitalanomali,seriousnessother,patient_reaction_reactionmeddrapt,occurcountry,primarysource_reportercountry,patient_patientagegroup,patient_patientonsetage,patient_patientonsetageunit,patient_patientsex,patientreactionreactionoutcome
+CASE-1,1,2025-01-15,1,1,0,0,0,0,0,Acute kidney injury,US,US,,74,801,M,1
+CASE-1,1,2025-01-15,1,1,0,0,0,0,0,Bradycardia,US,US,,74,801,M,3
+CASE-2,1,2025-03-02,1,0,1,1,0,0,0,Drug ineffective,DE,DE,,51,801,F,3
+CASE-2,1,2025-03-02,1,0,1,1,0,0,0,Acute kidney injury,DE,DE,,51,801,F,3
+CASE-3,0,2025-05-20,0,0,0,0,0,0,0,Headache,FR,FR,,30,802,F,1
+CASE-4,1,2025-07-11,1,0,0,0,1,0,1,Cardiac failure,GB,UK,,81,801,M,2
+CASE-5,1,2025-09-30,1,1,0,0,0,0,0,Dizziness,US,US,,12,801,U,6
+CASE-5,1,2025-09-30,1,1,0,0,0,0,0,Syncope,US,US,,12,801,U,1

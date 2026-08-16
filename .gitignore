@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Input data (synthetic/derived-public, exercise-only, no redistribution)
+data/*.csv
+data/*.xlsx
+
+# Pipeline outputs (regenerate with a run)
+outputs/
+
+# OS / editor
+.DS_Store
+Thumbs.db

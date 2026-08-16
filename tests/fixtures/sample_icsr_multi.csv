@@ -1,0 +1,9 @@
+safetyreportid,safetyreportversion,serious,receivedate,fulfillexpeditecriteria,seriousnessdeath,seriousnesslifethreatening,seriousnesshospitalization,seriousnessdisabling,seriousnesscongenitalanomali,seriousnessother,patient_reaction_reactionmeddrapt,occurcountry,primarysource_reportercountry,patient_patientagegroup,patient_patientonsetage,patient_patientonsetageunit,patient_patientsex,patient_reaction_reactionoutcome
+CASE-A,1,serious,20250115,yes,no,yes,no,no,no,yes,"Acute kidney injury,Bradycardia",us,us,elderly,74,year,male,"recovered/resolved,unknown"
+CASE-A,2,serious,20250115,yes,no,yes,no,no,no,yes,"Acute kidney injury,Bradycardia",us,us,elderly,74,year,male,"recovered/resolved,unknown"
+CASE-B,1,not serious,20250302,no,no,no,no,no,no,no,Headache,fr,fr,adult,30,month,female,recovering/resolving
+CASE-C,1,serious,20250410,yes,yes,no,no,no,no,no,Drug ineffective,de,de,,51,year,female,not recovered/not resolved/ongoing
+CASE-C,1,serious,20250410,yes,yes,no,no,no,no,no,Dizziness,de,de,,51,year,female,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+CASE-D,1,serious,20250711,yes,no,no,no,yes,no,no,Cardiac failure,gb,uk,,81,year,male,"unknown,unknown"
+CASE-E,1,serious,20250930,yes,no,no,yes,no,no,no,Syncope,us,us,,12,year,male,recovered/resolved
+CASE-E,2,serious,20251005,yes,no,no,yes,no,no,no,"Syncope,Hypotension",us,us,,12,year,male,"recovered/resolved,unknown"
